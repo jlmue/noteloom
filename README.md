@@ -1,6 +1,6 @@
 # NoteLoom
 
-> A modern, full-stack note management application built with Laravel 12 and Livewire 3.6
+> A modern, full-stack note management application built with Laravel 13 and Livewire 3.6
 
 > This application has been developed with Claude Code (Sonnet 4.5)
 
@@ -13,7 +13,7 @@
 ## 🎯 Project Context
 
 This application was developed as a solution to a technical assessment challenge with the following constraints:
-- **Tech stack:** Laravel 12 + Livewire 3.6 (no additional packages allowed)
+- **Tech stack:** Laravel 13 + Livewire 3.6 (no additional packages allowed)
 - **Goal:** Demonstrate best practices in modern full-stack development
 - **Focus areas:** Code quality, Laravel conventions, reactive UI patterns, and clean architecture
 
@@ -169,7 +169,7 @@ This application fulfills all core requirements and includes several bonus featu
 
 Before installing NoteLoom, ensure your system meets these requirements:
 
-- **PHP:** 8.2 or higher
+- **PHP:** 8.3 or higher (developed on 8.6)
 - **Composer:** Latest version
 - **Node.js:** v24.11.0
 - **NPM:** v11.6.1
@@ -1158,9 +1158,9 @@ If you encounter issues:
 
 ### Backend
 
-- **Laravel 12** - PHP framework
+- **Laravel 13** - PHP framework
 - **Livewire 3.6** - Full-stack reactive framework
-- **PHP 8.2+** - Programming language
+- **PHP 8.3+** - Programming language
 - **SQLite** - Default database (MySQL/PostgreSQL supported)
 - **Pest** - Testing framework
 
