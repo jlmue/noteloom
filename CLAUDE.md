@@ -242,6 +242,7 @@ Since this is a Livewire-based application, implement CRUD using Livewire compon
 
 **Validation:**
 - Use Livewire's `#[Validate]` attributes or `$rules` property
+- **Validation strictness:** keep rules as restrictive as possible — explicit type, `min`/`max` bounds on every string/number/array, `Rule::enum()`/`in:` for closed sets, owner-scoped `exists:`, `mimes` + `max` for files, `array:keys` for arrays; `nullable`/`sometimes` only for genuinely optional fields
 - Required: `title` and `content`
 - Optional: `is_important` (defaults to false)
 
