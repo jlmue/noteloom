@@ -4,8 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Laravel 12 application with Livewire 3.6 for reactive frontend components. The project uses:
-- PHP 8.2+
+This is a Laravel 13 application with Livewire 3.6 for reactive frontend components. The project uses:
+- PHP 8.3+ (developed on 8.6)
 - Pest for testing
 - Tailwind CSS 4.0
 - Vite for asset compilation
