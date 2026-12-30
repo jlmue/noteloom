@@ -1,16 +1,45 @@
-# NoteLoom
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/readme/hero-light.svg"><img src=".github/readme/hero-light.svg" width="100%" alt="NoteLoom: A modern, full-stack note management application built with Laravel 13 and Livewire 3.6"></picture>
+</p>
 
-> A modern, full-stack note management application built with Laravel 13 and Livewire 3.6
+<p align="center">
+  This application has been developed with Claude Code (Sonnet 4.5)<br>
+  Future security improvements are contained in SECURITY_REPORT.md file
+</p>
 
-> This application has been developed with Claude Code (Sonnet 4.5)
+<p align="center">
+  <a href="#features">Features</a>&nbsp;·
+  <a href="#requirements-met">Requirements&nbsp;Met</a>&nbsp;·
+  <a href="#prerequisites">Prerequisites</a>&nbsp;·
+  <a href="#quick-start"><b>Quick Start</b></a>&nbsp;·
+  <a href="#manual-installation">Manual&nbsp;Installation</a>&nbsp;·
+  <a href="#demo-account">Demo&nbsp;Account</a>&nbsp;·
+  <a href="#running-the-application">Running&nbsp;the&nbsp;Application</a>&nbsp;·
+  <a href="#usage-guide">Usage&nbsp;Guide</a>&nbsp;·
+  <a href="#application-architecture">Application&nbsp;Architecture</a>&nbsp;·
+  <a href="#database-schema">Database&nbsp;Schema</a>&nbsp;·
+  <a href="#development">Development</a>&nbsp;·
+  <a href="#testing">Testing</a>&nbsp;·
+  <a href="#troubleshooting">Troubleshooting</a>&nbsp;·
+  <a href="#tech-stack">Tech&nbsp;Stack</a>
+</p>
 
-> Future security improvements are contained in SECURITY_REPORT.md file
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8.3%2B-120e10?style=flat-square&labelColor=49494a" alt="PHP 8.3 or higher">
+  <img src="https://img.shields.io/badge/Laravel-13-120e10?style=flat-square&labelColor=49494a" alt="Laravel 13">
+  <img src="https://img.shields.io/badge/Livewire-3.6-120e10?style=flat-square&labelColor=49494a" alt="Livewire 3.6">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-4.0-120e10?style=flat-square&labelColor=49494a" alt="Tailwind CSS 4.0">
+</p>
+
+<br>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dashboard-dark.png"><source media="(prefers-color-scheme: light)" srcset=".github/readme/dashboard-light.png"><img src=".github/readme/dashboard-light.png" width="100%" alt="NoteLoom Application Screenshot"></picture>
+</p>
 
 **NoteLoom** is a professional demonstration application showcasing advanced proficiency in Laravel and modern frontend frameworks. Built as a technical showcase, it implements a complete note management system with real-time reactive components, intelligent database-driven search and pagination, and a polished, responsive user interface.
 
-![NoteLoom Application Screenshot](public/images/noteloom.png)
-
-## 🎯 Project Context
+## Project Context
 
 This application was developed as a solution to a technical assessment challenge with the following constraints:
 - **Tech stack:** Laravel 13 + Livewire 3.6 (no additional packages allowed)
@@ -21,28 +50,17 @@ This application was developed as a solution to a technical assessment challenge
 
 ---
 
-## Table of Contents
+<br>
 
-- [Features](#features)
-- [Requirements Met](#requirements-met)
-- [Prerequisites](#prerequisites)
-- [Quick Start](#quick-start)
-- [Manual Installation](#manual-installation)
-- [Demo Account](#demo-account)
-- [Running the Application](#running-the-application)
-- [Usage Guide](#usage-guide)
-- [Application Architecture](#application-architecture)
-- [Database Schema](#database-schema)
-- [Development](#development)
-- [Testing](#testing)
-- [Troubleshooting](#troubleshooting)
-- [Tech Stack](#tech-stack)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/part-the-app-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/readme/part-the-app-light.svg"><img src=".github/readme/part-the-app-light.svg" width="100%" alt="Part 1 of 4: The app"></picture>
+</p>
 
----
+<br>
 
 ## Features
 
-### Core Functionality ✅
+### Core Functionality
 
 - **Complete CRUD Operations**
   - Create new notes with title, content, and importance flag
@@ -132,30 +150,30 @@ This application was developed as a solution to a technical assessment challenge
 
 This application fulfills all core requirements and includes several bonus features:
 
-### ✅ Core Requirements (All Implemented)
+### Core Requirements (All Implemented)
 
 | Requirement | Status | Implementation                     |
 |------------|--------|------------------------------------|
-| Display all notes | ✅ Complete | Dashboard with paginated note list |
-| Create new notes | ✅ Complete | Form with validation               |
-| Edit existing notes | ✅ Complete | Inline editing with save/cancel    |
-| Delete notes | ✅ Complete | Delete with confirmation dialog    |
-| Responsive design | ✅ Complete | Mobile-first Tailwind CSS design   |
-| Note: title field | ✅ Complete | String field with validation       |
-| Note: content field | ✅ Complete | Text field with validation         |
-| Note: created_at | ✅ Complete | Automatic timestamps               |
-| Note: is_important | ✅ Complete | Boolean field with toggle          |
+| Display all notes | Complete | Dashboard with paginated note list |
+| Create new notes | Complete | Form with validation               |
+| Edit existing notes | Complete | Inline editing with save/cancel    |
+| Delete notes | Complete | Delete with confirmation dialog    |
+| Responsive design | Complete | Mobile-first Tailwind CSS design   |
+| Note: title field | Complete | String field with validation       |
+| Note: content field | Complete | Text field with validation         |
+| Note: created_at | Complete | Automatic timestamps               |
+| Note: is_important | Complete | Boolean field with toggle          |
 
-### ⭐ Bonus Features (Implemented)
+### Bonus Features (Implemented)
 
 | Bonus Feature | Status | Implementation Details |
 |--------------|--------|----------------------|
-| Search functionality | ✅ Complete | Real-time search in title and content |
-| Filter functionality | ✅ Complete | Filter by importance status |
-| Sorting | ✅ Complete | Sort by creation date (newest first) |
-| Tests | ✅ Complete | Pest feature tests included |
+| Search functionality | Complete | Real-time search in title and content |
+| Filter functionality | Complete | Filter by importance status |
+| Sorting | Complete | Sort by creation date (newest first) |
+| Tests | Complete | Pest feature tests included |
 
-### 🏆 Additional Enhancements
+### Additional Enhancements
 
 - **Service Layer Pattern**: Clean architecture with `NoteSearchService`
 - **Demo Data Seeder**: Realistic example data with `NoteSeeder`
@@ -164,6 +182,14 @@ This application fulfills all core requirements and includes several bonus featu
 - **Error Handling**: Graceful error messages and validation feedback
 
 ---
+
+<br>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/part-get-started-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/readme/part-get-started-light.svg"><img src=".github/readme/part-get-started-light.svg" width="100%" alt="Part 2 of 4: Get started"></picture>
+</p>
+
+<br>
 
 ## Prerequisites
 
@@ -206,12 +232,12 @@ composer setup
 ```
 
 This command will:
-- ✅ Install Composer dependencies
-- ✅ Create `.env` file from `.env.example`
-- ✅ Generate application key
-- ✅ Run database migrations
-- ✅ Install NPM dependencies
-- ✅ Build frontend assets
+- Install Composer dependencies
+- Create `.env` file from `.env.example`
+- Generate application key
+- Run database migrations
+- Install NPM dependencies
+- Build frontend assets
 
 ### 3. Seed Demo Data (Optional)
 
@@ -228,10 +254,10 @@ composer dev
 ```
 
 This starts all development services concurrently:
-- 🌐 PHP development server → http://localhost:8000
-- 🔄 Queue worker
-- 📋 Log viewer (Pail)
-- ⚡ Vite dev server with Hot Module Replacement
+- PHP development server → http://localhost:8000
+- Queue worker
+- Log viewer (Pail)
+- Vite dev server with Hot Module Replacement
 
 ### 5. Access the Application
 
@@ -352,10 +378,10 @@ Password: yFvvYxs!RYPR1fY2gNu&%Wy#LwFpicik
 ### Included Demo Data
 
 The seeder creates:
-- ✅ 1 demo user account
-- ✅ 100 realistic example notes with varied content
-- ✅ Mix of important and regular notes
-- ✅ Timestamps spanning the last 3 months
+- 1 demo user account
+- 100 realistic example notes with varied content
+- Mix of important and regular notes
+- Timestamps spanning the last 3 months
 
 ---
 
@@ -638,6 +664,14 @@ While NoteLoom doesn't have dedicated keyboard shortcuts, you can use standard b
 - Try refreshing the page
 
 ---
+
+<br>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/part-architecture-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/readme/part-architecture-light.svg"><img src=".github/readme/part-architecture-light.svg" width="100%" alt="Part 3 of 4: Architecture"></picture>
+</p>
+
+<br>
 
 ## Application Architecture
 
@@ -996,6 +1030,14 @@ Note::where('user_id', $userId)
 
 ---
 
+<br>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/part-development-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/readme/part-development-light.svg"><img src=".github/readme/part-development-light.svg" width="100%" alt="Part 4 of 4: Development"></picture>
+</p>
+
+<br>
+
 ## Development
 
 ### Code Quality
@@ -1156,6 +1198,10 @@ If you encounter issues:
 
 ## Tech Stack
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/readme/stack-light.svg"><img src=".github/readme/stack-light.svg" width="100%" alt="Laravel 13, Livewire 3.6, PHP 8.3+, Tailwind CSS 4.0, Pest"></picture>
+</p>
+
 ### Backend
 
 - **Laravel 13** - PHP framework
@@ -1229,4 +1275,5 @@ This project is open-sourced software licensed under the [MIT license](https://o
 
 ---
 
-**Built with ❤️ using Laravel and Livewire**
+<br>
+<a href="https://www.jlmueller.de"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/signature-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/readme/signature-light.svg"><img src=".github/readme/signature-light.svg" width="100%" alt="Built using Laravel and Livewire: www.jlmueller.de"></picture></a>

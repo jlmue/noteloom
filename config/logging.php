@@ -1,9 +1,15 @@
 <?php
 
+use App\Support\LimitLogHandlersToOwnLevel;
 use Monolog\Handler\NullHandler;
 use Monolog\Handler\StreamHandler;
 use Monolog\Handler\SyslogUdpHandler;
+use Monolog\Level;
 use Monolog\Processor\PsrLogMessageProcessor;
+
+/** The log levels from LOG_LEVEL upwards, each of which gets a file of its own. */
+$levels = array_map(fn (Level $level): string => $level->toPsrLogLevel(), Level::cases());
+$levels = array_slice($levels, (int) array_search(strtolower((string) env('LOG_LEVEL', 'debug')), $levels, true));
 
 return [
 
@@ -54,7 +60,7 @@ return [
 
         'stack' => [
             'driver' => 'stack',
-            'channels' => explode(',', (string) env('LOG_STACK', 'single')),
+            'channels' => explode(',', (string) env('LOG_STACK', 'single,levels')),
             'ignore_exceptions' => false,
         ],
 
@@ -64,6 +70,23 @@ return [
             'level' => env('LOG_LEVEL', 'debug'),
             'replace_placeholders' => true,
         ],
+
+        'levels' => [
+            'driver' => 'stack',
+            'channels' => array_map(fn (string $level): string => 'level_'.$level, $levels),
+            'ignore_exceptions' => false,
+        ],
+
+        ...array_combine(
+            array_map(fn (string $level): string => 'level_'.$level, $levels),
+            array_map(fn (string $level): array => [
+                'driver' => 'single',
+                'path' => storage_path('logs/'.$level.'.log'),
+                'level' => $level,
+                'tap' => [LimitLogHandlersToOwnLevel::class],
+                'replace_placeholders' => true,
+            ], $levels),
+        ),
 
         'daily' => [
             'driver' => 'daily',
